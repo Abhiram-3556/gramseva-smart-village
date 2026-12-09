@@ -1,0 +1,6 @@
+{
+  "name": "GramSeva",
+  "description": "Smart Village Problem Reporting & Waste Management System for rural citizens, drivers, and Gram Panchayat administrators in English and Kannada.",
+  "requestFramePermissions": ["geolocation", "camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
